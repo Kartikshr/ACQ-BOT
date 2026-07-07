@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "q1",
+    "question": "What is ILIZIEN?",
+    "answer": "ILIZIEN is a next-generation software engineering, consulting, and digital solutions firm."
+  },
+  {
+    "id": "q2",
+    "question": "What does ILIZIEN design and deploy?",
+    "answer": "It designs, builds, and deploys high-performance web systems, secure database nodes, and cloud infrastructures."
+  },
+  {
+    "id": "q3",
+    "question": "Who are ILIZIEN's primary clients?",
+    "answer": "ILIZIEN serves enterprise and defense clients worldwide."
+  },
+  {
+    "id": "q4",
+    "question": "What is ILIZIEN's core mission?",
+    "answer": "ILIZIEN's core directive is to eliminate architectural compromises in software engineering."
+  },
+  {
+    "id": "q5",
+    "question": "What kind of software infrastructures does ILIZIEN construct?",
+    "answer": "It constructs high-availability software infrastructures combining unmatched speed with high security."
+  },
+  {
+    "id": "q6",
+    "question": "What range of solutions does ILIZIEN provide?",
+    "answer": "From custom B2B e-commerce directories to air-gapped secure database nodes, it delivers absolute software reliability."
+  },
+  {
+    "id": "q7",
+    "question": "Who does ILIZIEN partner with?",
+    "answer": "It partners with national commands, defense research labs, and growing commercial enterprises."
+  },
+  {
+    "id": "q8",
+    "question": "What query speed do ILIZIEN engineers ensure?",
+    "answer": "Engineers ensure every query runs at sub-millisecond speeds."
+  },
+  {
+    "id": "q9",
+    "question": "How do backups function in ILIZIEN systems?",
+    "answer": "Backups sync seamlessly without any failure points."
+  },
+  {
+    "id": "q10",
+    "question": "Are ILIZIEN's data flows secure?",
+    "answer": "Yes, all data flows remain completely encrypted."
+  },
+  {
+    "id": "q11",
+    "question": "What happens at ILIZIEN R&D Labs?",
+    "answer": "It is where secure software systems and advanced code layers are constructed."
+  },
+  {
+    "id": "q12",
+    "question": "How many system architects and developers are at ILIZIEN?",
+    "answer": "ILIZIEN has over 500 system architects and developers."
+  },
+  {
+    "id": "q13",
+    "question": "How many production deployment syncs has ILIZIEN completed?",
+    "answer": "ILIZIEN has completed over 15,000 production deployment syncs."
+  },
+  {
+    "id": "q14",
+    "question": "What quality control certification does ILIZIEN hold?",
+    "answer": "ILIZIEN holds the ISO 9001:2015 Certified Quality Control Standard."
+  },
+  {
+    "id": "q15",
+    "question": "What is the Technical Rigor pillar?",
+    "answer": "It means choosing structural integrity over temporary patches by ensuring every system is cataloged, modeled, and load-tested."
+  },
+  {
+    "id": "q16",
+    "question": "What is the Absolute Cryptography pillar?",
+    "answer": "It places security checkpoints at every system intersection, securing database fields, auth tokens, and session keys."
+  },
+  {
+    "id": "q17",
+    "question": "What is the Seamless Usability pillar?",
+    "answer": "It creates clean visual panels presenting complex metrics to users in real time."
+  },
+  {
+    "id": "q18",
+    "question": "What defense systems are engineered by ILIZIEN?",
+    "answer": "Critical defense frameworks including INDRA, NDCHSA, ACQ CDF, WESEE, SAMUHA, ITTTM, UWR, and INCS portals."
+  },
+  {
+    "id": "q19",
+    "question": "Can ILIZIEN deploy software in offline military structures?",
+    "answer": "Yes, systems are engineered to deploy in restricted, fully air-gapped network command structures."
+  },
+  {
+    "id": "q20",
+    "question": "What custom operational logic does ILIZIEN write for defense?",
+    "answer": "It writes validation logic, sensor telemetry synchronization protocols, and automated diagnostic checks."
+  },
+  {
+    "id": "q21",
+    "question": "What is INDRA?",
+    "answer": "INDRA stands for the Indian Navy Database for Ranging Activity, a localized database command node."
+  },
+  {
+    "id": "q22",
+    "question": "What is NDCHSA?",
+    "answer": "It is the Naval Dockyard Civilian HR Software Solution, an AI-powered HR platform with automated resume parsing."
+  },
+  {
+    "id": "q23",
+    "question": "What is ACQ CDF?",
+    "answer": "It is the Acquisition Common Data Framework, a VCNS-compliant procurement framework for Naval acquisition pipelines."
+  },
+  {
+    "id": "q24",
+    "question": "What is the WESEE Tasking Portal?",
+    "answer": "A secure internal tasking portal engineered for the Weapons and Electronics Systems Engineering Establishment."
+  },
+  {
+    "id": "q25",
+    "question": "What is SAMUHA Indian Navy?",
+    "answer": "It is a Collaborative Fleet Operations Hub designed for fleet planning and node networking."
+  },
+  {
+    "id": "q26",
+    "question": "What does ITTTM do?",
+    "answer": "The Integrated Trial Testing and Running Module logs real-time telemetry data during sea trials and weapons runs."
+  },
+  {
+    "id": "q27",
+    "question": "What is UWR Indian Navy?",
+    "answer": "The Under Water Ranges portal handles acoustic signature telemetry and hydrophone data logs."
+  },
+  {
+    "id": "q28",
+    "question": "What is the INCS Portal?",
+    "answer": "A smart-card-based e-commerce portal built for the Indian Naval Canteen Services featuring inventory management."
+  },
+  {
+    "id": "q29",
+    "question": "What commercial and enterprise projects has ILIZIEN built?",
+    "answer": "Projects include the DEFEXPO Website, PMS, CMMS, TRIPATHI FOREX Website, and Flipkart Student Academic Website."
+  },
+  {
+    "id": "q30",
+    "question": "What is the DEFEXPO Website project?",
+    "answer": "A premium web portal built for the DEFEXPO international defense exhibition under tag #DEF-EXPO-2026."
+  },
+  {
+    "id": "q31",
+    "question": "What features are included in the PMS project?",
+    "answer": "PMS (Project Management System) is an enterprise SaaS featuring interactive Kanban boards and Gantt chart resource allocations."
+  },
+  {
+    "id": "q32",
+    "question": "What does the CMMS project do?",
+    "answer": "CMMS is a Comprehensive Maintenance Management System used for enterprise equipment audits and spare parts inventory tracking."
+  },
+  {
+    "id": "q33",
+    "question": "What features are on the TRIPATHI FOREX Website?",
+    "answer": "It is a high-performance financial portal displaying live exchange rate tickers and currency booking systems."
+  },
+  {
+    "id": "q34",
+    "question": "What is the Flipkart Student Academic Website?",
+    "answer": "An academic promotional hub featuring secure college ID verification and exclusive student discounts."
+  },
+  {
+    "id": "q35",
+    "question": "Does ILIZIEN provide physical hosting?",
+    "answer": "Yes, it manages high-availability hardware server clusters for local hosting options."
+  },
+  {
+    "id": "q36",
+    "question": "What core categories are in the Services Suite?",
+    "answer": "Web Designing, Web Development, Dedicated Servers, Mobile App Development, Web Hosting, Multimedia Graphic Design, and Digital Marketing."
+  },
+  {
+    "id": "q37",
+    "question": "What types of web design options are available?",
+    "answer": "Ecommerce, Custom, Mobile, Corporate, Responsive, Dynamic, and Static Web Design, plus Website Redesigning and PSD to HTML."
+  },
+  {
+    "id": "q38",
+    "question": "What standards do ILIZIEN web layouts follow?",
+    "answer": "They focus on conversions, custom tailored user interfaces, and WCAG-compliant layouts."
+  },
+  {
+    "id": "q39",
+    "question": "What backend tools are used for web development?",
+    "answer": "Robust architectures are built using frameworks like Django, Node.js, and modern APIs."
+  },
+  {
+    "id": "q40",
+    "question": "What web development service lines are listed?",
+    "answer": "AMP, PHP, WordPress, Magento, Custom Web Development, Web Portals, CMS (Joomla, Drupal), and 3rd Party API Integration."
+  },
+  {
+    "id": "q41",
+    "question": "What types of dedicated servers do you manage?",
+    "answer": "Managed Linux and Windows dedicated servers featuring air-gapped parameters, dual redundant backups, and DDoS prevention."
+  },
+  {
+    "id": "q42",
+    "question": "What mobile operating systems does ILIZIEN build for?",
+    "answer": "Native iOS, Android, and cross-platform mobile apps with secure offline database synchronization."
+  },
+  {
+    "id": "q43",
+    "question": "What mobile services are listed?",
+    "answer": "Android, iOS, Windows, Blackberry, Native, and Phonegap App Development."
+  },
+  {
+    "id": "q44",
+    "question": "What corporate web hosting variations are available?",
+    "answer": "Linux, Email, Reseller, Windows, and Ecommerce Hosting with automated daily backups and edge caching."
+  },
+  {
+    "id": "q45",
+    "question": "What assets are designed under Multimedia Graphic Design?",
+    "answer": "Logo design, PDF/Brochure designing, Flipbook designing, and animated explainer videos."
+  },
+  {
+    "id": "q46",
+    "question": "What service lines fall under Digital Marketing?",
+    "answer": "SEO Services, Affiliate, Online, and Email Marketing, Conversion Rate Optimization, Multivariate Testing, Content Writing, Link Building, and ORM."
+  },
+  {
+    "id": "q47",
+    "question": "What frontend technologies are used?",
+    "answer": "React, JavaScript, TypeScript, CSS, HTML, Vue.js, Angular, and Tailwind."
+  },
+  {
+    "id": "q48",
+    "question": "What is the team's proficiency level in React and JavaScript?",
+    "answer": "The team holds 'Expert' level status in both React and JavaScript."
+  },
+  {
+    "id": "q49",
+    "question": "What backend technologies are in the stack?",
+    "answer": "Node.js, Python, MongoDB, PostgreSQL, Java, Express, DynamoDB, and MySQL."
+  },
+  {
+    "id": "q50",
+    "question": "What is the team's proficiency level in PostgreSQL and Node.js?",
+    "answer": "The team holds 'Expert' level status in both Node.js and PostgreSQL."
+  },
+  {
+    "id": "q51",
+    "question": "What DevOps technologies are utilized?",
+    "answer": "Jenkins, AWS, Docker, Kubernetes, and GitLab CI/CD."
+  },
+  {
+    "id": "q52",
+    "question": "What is the proficiency level for AWS and Docker?",
+    "answer": "ILIZIEN holds 'Expert' proficiency status for both AWS and Docker environments."
+  },
+  {
+    "id": "q53",
+    "question": "Is ILIZIEN actively hiring?",
+    "answer": "Yes, ILIZIEN is hiring innovators, creators, and problem-solvers."
+  },
+  {
+    "id": "q54",
+    "question": "What employee benefits are offered by ILIZIEN?",
+    "answer": "Collaborative culture, comprehensive health & wellness insurance, career growth learning, and flexible work-life balance hours."
+  },
+  {
+    "id": "q55",
+    "question": "What did artist Soma Mukherjee praise about ILIZIEN?",
+    "answer": "Praised their strong work ethics, brilliant creativity, and amazing work culture."
+  },
+  {
+    "id": "q56",
+    "question": "What did Cdr Sanjeev Singh (Retd) from Deloitte state?",
+    "answer": "He vouches for the exceptional quality of work and responsible business conduct of the firm."
+  },
+  {
+    "id": "q57",
+    "question": "What was Ananya Singh's review from NamasteFoods?",
+    "answer": "Stated that ILIZIEN truly understands the Indian market and their localized campaigns were a game-changer."
+  },
+  {
+    "id": "q58",
+    "question": "What capability did Cdr Ajit Pal Singh (Retd) highlight?",
+    "answer": "Highlighted ILIZIEN's expertise in multi-level access control and complex data architectures."
+  },
+  {
+    "id": "q59",
+    "question": "What result did the anonymous e-commerce client achieve?",
+    "answer": "They experienced a 150% increase in online sales within months of implementing the platform."
+  },
+  {
+    "id": "q60",
+    "question": "How do I book a secure engineering consult session?",
+    "answer": "Click on the main Call to Action button: 'Consult an Architect'."
+  },
+  {
+    "id": "q61",
+    "question": "Where can I find the company's official blog?",
+    "answer": "It is accessible via the 'Blog' link located within the footer navigation links."
+  },
+  {
+    "id": "q62",
+    "question": "Does ILIZIEN have a dedicated press page?",
+    "answer": "Yes, media and corporate updates can be found under the 'Press' link in the footer."
+  },
+  {
+    "id": "q63",
+    "question": "What links are nested under the Company footer menu?",
+    "answer": "About Us, Careers, Press, Blog, and Contact."
+  },
+  {
+    "id": "q64",
+    "question": "What links are nested under the Services footer menu?",
+    "answer": "Web Designing, Web Development, Dedicated Server, Mobile App Development, Web Hosting, Multimedia Graphic Design, and Digital Marketing."
+  },
+  {
+    "id": "q65",
+    "question": "What is the domain name of the company website?",
+    "answer": "The website domain is ILIZIEN.COM."
+  },
+  {
+    "id": "q66",
+    "question": "Are ILIZIEN's database systems fast?",
+    "answer": "Yes, our custom database optimizations ensure all queries execute at sub-millisecond speeds."
+  },
+  {
+    "id": "q67",
+    "question": "What does a VCNS-compliant framework mean?",
+    "answer": "It means the procurement frameworks adhere strictly to specific defense-grade data standards required for naval operations."
+  },
+  {
+    "id": "q68",
+    "question": "Does ILIZIEN build custom web apps?",
+    "answer": "Yes, we offer custom web development services tailored to specific business logic."
+  },
+  {
+    "id": "q69",
+    "question": "Do you offer WordPress services?",
+    "answer": "Yes, WordPress web development is explicitly supported under our Web Development suite."
+  },
+  {
+    "id": "q70",
+    "question": "Can ILIZIEN redesign an existing website?",
+    "answer": "Yes, we offer professional Website Redesigning services within our web design options."
+  },
+  {
+    "id": "q71",
+    "question": "What does the automated resume parsing feature do in NDCHSA?",
+    "answer": "It extracts candidate metrics automatically to simplify civilian HR workflows at the Naval Dockyard."
+  },
+  {
+    "id": "q72",
+    "question": "What security options protect the dedicated servers?",
+    "answer": "Servers feature hardware air-gapped parameters, dual redundant backups, and enterprise DDoS prevention."
+  },
+  {
+    "id": "q73",
+    "question": "Does ILIZIEN develop for Apple iOS?",
+    "answer": "Yes, native iOS app development is a core part of our mobile engineering portfolio."
+  },
+  {
+    "id": "q74",
+    "question": "Does ILIZIEN develop for Android mobile platforms?",
+    "answer": "Yes, we provide end-to-end native Android app development services."
+  },
+  {
+    "id": "q75",
+    "question": "What type of tracking is available on the CMMS platform?",
+    "answer": "It allows managers to track physical equipment audits and maintain spare parts inventory catalogs dynamically."
+  },
+  {
+    "id": "q76",
+    "question": "Can I integrate custom third-party APIs with my software?",
+    "answer": "Yes, 3rd Party API Integration is one of our primary web development service offerings."
+  },
+  {
+    "id": "q77",
+    "question": "Does ILIZIEN provide corporate email hosting?",
+    "answer": "Yes, secure Email Hosting is available under our Web Hosting solutions suite."
+  },
+  {
+    "id": "q78",
+    "question": "What does the Tripathi Forex tracker display?",
+    "answer": "It displays live, dynamic exchange rate tickers to site users in real time."
+  },
+  {
+    "id": "q79",
+    "question": "How are students authenticated on the Flipkart hub?",
+    "answer": "Students are authenticated via a secure college ID verification gateway."
+  },
+  {
+    "id": "q80",
+    "question": "What is the focus of your SEO services?",
+    "answer": "Our SEO services focus on organic rank building, visibility maximization, and driving conversion architecture traffic."
+  },
+  {
+    "id": "q81",
+    "question": "What level of proficiency does your team have with Angular?",
+    "answer": "Our frontend engineering division holds an 'Advanced' level status in Angular."
+  },
+  {
+    "id": "q82",
+    "question": "What level of proficiency does your team have with Python?",
+    "answer": "Our backend developers hold an 'Advanced' level status in Python configuration."
+  },
+  {
+    "id": "q83",
+    "question": "Does ILIZIEN work with Kubernetes?",
+    "answer": "Yes, Kubernetes is utilized at an 'Advanced' level within our DevOps pipelines."
+  },
+  {
+    "id": "q84",
+    "question": "Can you handle Magento e-commerce setups?",
+    "answer": "Yes, Magento web development is fully supported within our specialized development service vertical."
+  },
+  {
+    "id": "q85",
+    "question": "What is an interactive flipbook?",
+    "answer": "It is a dynamic digital brochure format designed under our Multimedia Graphic Design suite."
+  },
+  {
+    "id": "q86",
+    "question": "Does the firm provide link building services?",
+    "answer": "Yes, professional link building services are available under our digital marketing frameworks."
+  },
+  {
+    "id": "q87",
+    "question": "What standard protects database fields under absolute cryptography?",
+    "answer": "Every intersecting node uses custom encryption protocols to shield records from physical or remote exposure."
+  },
+  {
+    "id": "q88",
+    "question": "Are your hours flexible for employees?",
+    "answer": "Yes, we support remote work and flexible scheduling options to maximize work-life balance."
+  },
+  {
+    "id": "q89",
+    "question": "Who can I contact to discuss project cost and timelines?",
+    "answer": "You can launch a project discussion by utilizing the 'Consult an Architect' feature."
+  },
+  {
+    "id": "q90",
+    "question": "What is monitored by the ITTTM module?",
+    "answer": "It captures and logs live telemetry data metrics during sensitive naval sea trials and weapon runs."
+  },
+  {
+    "id": "q91",
+    "question": "What are hydrophone readings used for in the UWR portal?",
+    "answer": "They map and trace acoustic signature telemetry data for underwater ranges commands."
+  },
+  {
+    "id": "q92",
+    "question": "Does ILIZIEN support Joomla sites?",
+    "answer": "Yes, Joomla web development is available as a service vertical under web systems."
+  },
+  {
+    "id": "q93",
+    "question": "Do you build custom corporate portals?",
+    "answer": "Yes, web portal development is a premier service offering within our corporate programming workflows."
+  },
+  {
+    "id": "q94",
+    "question": "What does a responsive website mean?",
+    "answer": "It means the website UI auto-scales perfectly to look flawless on both desktop monitors and mobile device screens."
+  },
+  {
+    "id": "q95",
+    "question": "What is the purpose of multivariate testing?",
+    "answer": "It evaluates multiple website layout parameters concurrently to isolate configurations that optimize digital conversions."
+  },
+  {
+    "id": "q96",
+    "question": "Is the team skilled with MongoDB?",
+    "answer": "Yes, the engineering core holds an 'Advanced' ranking in MongoDB systems optimization."
+  },
+  {
+    "id": "q97",
+    "question": "Is content writing part of your marketing options?",
+    "answer": "Yes, professional content writing services are provided under our digital marketing division."
+  },
+  {
+    "id": "q98",
+    "question": "What did Vikram Gupta from InnovateIndia say about your turnaround times?",
+    "answer": "He praised their exceptional service speeds and exceptionally quick turnaround windows."
+  },
+  {
+    "id": "q99",
+    "question": "Does ILIZIEN use Tailwind CSS?",
+    "answer": "Yes, our layout specialists hold an 'Expert' level ranking in Tailwind CSS integrations."
+  },
+  {
+    "id": "q100",
+    "question": "What is the primary objective of ILIZIEN architectures?",
+    "answer": "To provide high-availability engineering with zero bottlenecks, zero failure points, and robust cryptographical security layers."
+  },
+  {
+    "id": "q101",
+    "question": "Does ILIZIEN provide software consulting?",
+    "answer": "Yes, it is a key capability pillar listed alongside our core software engineering disciplines."
+  },
+  {
+    "id": "q102",
+    "question": "What does an air-gapped secure database node protect against?",
+    "answer": "It completely isolates critical corporate or defense data assets away from internet threats and network exploits."
+  },
+  {
+    "id": "q103",
+    "question": "Can ILIZIEN assist with custom B2B e-commerce directories?",
+    "answer": "Yes, designing custom B2B directories is a core focus area under our web engineering portfolio."
+  },
+  {
+    "id": "q104",
+    "question": "How are system layouts verified under Technical Rigor?",
+    "answer": "Every layout is explicitly cataloged, mapped via architecture models, and stress-tested under heavy simulated load configurations."
+  },
+  {
+    "id": "q105",
+    "question": "What elements are wrapped in cryptography by default?",
+    "answer": "Database fields, user authentication tokens, and server session keys are secured at every intersection."
+  },
+  {
+    "id": "q106",
+    "question": "Are the visual panels designed by ILIZIEN dynamic?",
+    "answer": "Yes, they parse and present complex operational metrics to active users in real time."
+  },
+  {
+    "id": "q107",
+    "question": "What specific operational node was configured for the Indian Navy?",
+    "answer": "INDRA, a secure localized database command node for ranging activity data tracking."
+  },
+  {
+    "id": "q108",
+    "question": "Does the civilian HR platform include automated tools?",
+    "answer": "Yes, it integrates custom automated resume parsing frameworks to manage high-volume application sorting."
+  },
+  {
+    "id": "q109",
+    "question": "What does the ACQ CDF framework bridge?",
+    "answer": "It bridges secure administrative web dashboards directly with localized backend procurement databases."
+  },
+  {
+    "id": "q110",
+    "question": "What role does the SAMUHA hub play during operations?",
+    "answer": "It enables naval forces to perform collaborative fleet planning, safe message dispatch, and resilient node networking."
+  },
+  {
+    "id": "q111",
+    "question": "How does the ITTTM software treat raw sensor signals?",
+    "answer": "It intercepts raw telemetry streams during weapons runs and converts them into structured diagnostic panels."
+  },
+  {
+    "id": "q112",
+    "question": "What instruments connect to the UWR acoustic portal?",
+    "answer": "Underwater hydrophones stream real-time sound signature records directly into the UWR ranges analyzer module."
+  },
+  {
+    "id": "q113",
+    "question": "What features power the smart-card e-commerce system at INCS?",
+    "answer": "Secure smart-card user verification loops coupled with real-time backend inventory management architectures."
+  },
+  {
+    "id": "q114",
+    "question": "Can the DEFEXPO web portal handle sudden traffic surges?",
+    "answer": "Yes, it is custom-engineered as a premium high-performance portal designed to scale seamlessly under massive concurrent loads."
+  },
+  {
+    "id": "q115",
+    "question": "What scheduling tools are available in the PMS system?",
+    "answer": "Integrated Gantt charts designed specifically for complex enterprise resource allocations and project tracking."
+  },
+  {
+    "id": "q116",
+    "question": "What inventory data does the CMMS software organize?",
+    "answer": "It tracks enterprise spare parts logs, inventory thresholds, and ongoing factory equipment audits."
+  },
+  {
+    "id": "q117",
+    "question": "Can a user book transaction orders on Tripathi Forex?",
+    "answer": "Yes, the high-performance financial interface features a dedicated currency buy/sell booking system."
+  },
+  {
+    "id": "q118",
+    "question": "How does the Flipkart academic hub protect special student offers?",
+    "answer": "By forcing users to clear a secure college ID verification checkpoint before displaying promotional discounts."
+  },
+  {
+    "id": "q119",
+    "question": "What does WCAG-compliant design mean for an enterprise site?",
+    "answer": "It ensures web interfaces follow universal web accessibility guidelines so individuals with disabilities can browse flawlessly."
+  },
+  {
+    "id": "q120",
+    "question": "What backend architectures ensure sub-second response queries?",
+    "answer": "Highly optimized database queries running over customized Django, Node.js, and API configurations."
+  },
+  {
+    "id": "q121",
+    "question": "Does ILIZIEN provide AMP development?",
+    "answer": "Yes, Accelerated Mobile Pages (AMP) creation is a core service line under our web development offerings."
+  },
+  {
+    "id": "q122",
+    "question": "What CMS frameworks can ILIZIEN engineer?",
+    "answer": "We support extensive custom implementations across WordPress, Magento, Joomla, and Drupal systems."
+  },
+  {
+    "id": "q123",
+    "question": "Are your dedicated server setups managed or unmanaged?",
+    "answer": "We provide fully managed dedicated servers running on optimized Linux and Windows environments."
+  },
+  {
+    "id": "q124",
+    "question": "How does ILIZIEN prevent server-side data loss?",
+    "answer": "By configuring dual redundant backup networks that run alongside automated daily backup schedules."
+  },
+  {
+    "id": "q125",
+    "question": "Does ILIZIEN develop software for legacy devices like Blackberry?",
+    "answer": "Yes, Blackberry app development remains listed within our flexible mobile solutions archive."
+  },
+  {
+    "id": "q126",
+    "question": "What is Phonegap development?",
+    "answer": "A hybrid cross-platform mobile app framework engineered within our mobile services suite."
+  },
+  {
+    "id": "q127",
+    "question": "Do you offer web hosting reseller capabilities?",
+    "answer": "Yes, high-speed Reseller Hosting packages are fully managed under our web hosting stack."
+  },
+  {
+    "id": "q128",
+    "question": "What assets are delivered in an ILIZIEN corporate brand guide?",
+    "answer": "Custom logo layouts, corporate asset design matrices, typography sheets, and matching marketing brochures."
+  },
+  {
+    "id": "q129",
+    "question": "Can ILIZIEN script and produce animated explainer videos?",
+    "answer": "Yes, video animation and visual scripting are primary components of our Multimedia Graphic Design service line."
+  },
+  {
+    "id": "q130",
+    "question": "What marketing tools maximize a client's online reputation?",
+    "answer": "Our specialized Online Reputation Management (ORM) service pipelines combined with organic rank-building programs."
+  },
+  {
+    "id": "q131",
+    "question": "What is your team's skill level with TypeScript?",
+    "answer": "Our core frontend engineers possess an 'Advanced' operational ranking in TypeScript."
+  },
+  {
+    "id": "q132",
+    "question": "Does ILIZIEN engineer applications using Vue.js?",
+    "answer": "Yes, our team holds an 'Intermediate' level ranking in Vue.js framework implementations."
+  },
+  {
+    "id": "q133",
+    "question": "What is your expertise ranking for Java backend infrastructures?",
+    "answer": "We maintain an 'Advanced' qualification standard across all enterprise Java systems development."
+  },
+  {
+    "id": "q134",
+    "question": "Are your engineers familiar with Express framework architectures?",
+    "answer": "Yes, our backend team holds an 'Expert' ranking in Express framework logic."
+  },
+  {
+    "id": "q135",
+    "question": "What tier of competence does ILIZIEN have with DynamoDB?",
+    "answer": "Our engineers carry an 'Intermediate' proficiency ranking for DynamoDB cloud tables."
+  },
+  {
+    "id": "q136",
+    "question": "Does the team manage continuous delivery with Jenkins?",
+    "answer": "Yes, Jenkins CI/CD pipelines are managed at an 'Advanced' proficiency standard."
+  },
+  {
+    "id": "q137",
+    "question": "What CI/CD platform is paired with your engineering repositories?",
+    "answer": "GitLab CI/CD is utilized extensively at an 'Advanced' ranking level."
+  },
+  {
+    "id": "q138",
+    "question": "What does corporate wellness cover at ILIZIEN?",
+    "answer": "Comprehensive medical health insurance networks coupled with active employee wellness incentives."
+  },
+  {
+    "id": "q139",
+    "question": "How can I submit my resume for an open tech position?",
+    "answer": "You can explore open roles and send materials through the 'Careers' link located in our website footer."
+  },
+  {
+    "id": "q140",
+    "question": "What specific business conduct can clients vouch for?",
+    "answer": "Responsible, highly transparent business conduct backed by audited ISO 9001:2015 quality frameworks."
+  },
+  {
+    "id": "q141",
+    "question": "What multi-level access solutions has ILIZIEN successfully deployed?",
+    "answer": "Advanced cryptographic permission structures built explicitly for complex naval databases and enterprise SaaS grids."
+  },
+  {
+    "id": "q142",
+    "question": "What is the primary design philosophy at ILIZIEN?",
+    "answer": "Where aesthetics meet core functionality—ensuring beautiful visual panels interpret complex operational metrics accurately."
+  },
+  {
+    "id": "q143",
+    "question": "Does ILIZIEN build air-gapped architectures for commercial use?",
+    "answer": "While primarily used for defense commands, air-gapped security philosophies are selectively integrated into our high-value enterprise server networks."
+  },
+  {
+    "id": "q144",
+    "question": "What does load testing involve at ILIZIEN Labs?",
+    "answer": "Subjecting software nodes to extreme concurrent user volumes to confirm sub-millisecond query execution speeds do not degrade."
+  },
+  {
+    "id": "q145",
+    "question": "How are session hijacking attempts blocked by ILIZIEN?",
+    "answer": "By implementing absolute cryptography layers over all session tokens, auth token arrays, and network communication nodes."
+  },
+  {
+    "id": "q146",
+    "question": "What is the full name of the Weapons establishment ILIZIEN codes for?",
+    "answer": "Weapons and Electronics Systems Engineering Establishment (WESEE)."
+  },
+  {
+    "id": "q147",
+    "question": "What automated tools exist on the naval canteen site?",
+    "answer": "Automated inventory updates that sync immediately following verified smart-card user purchases."
+  },
+  {
+    "id": "q148",
+    "question": "Does ILIZIEN support Drupal software systems?",
+    "answer": "Yes, Drupal web development is supported within our custom web engineering branch."
+  },
+  {
+    "id": "q149",
+    "question": "What does DDoS prevention involve on your hosting clusters?",
+    "answer": "Hardware-level security appliances and optimized edge routing built to filter malicious data attacks instantly."
+  },
+  {
+    "id": "q150",
+    "question": "Are conversion rate optimization services data-driven?",
+    "answer": "Yes, they leverage extensive data from multivariate layout testing and user behavior analytics to maximize conversion pipelines."
+  },
+  {
+    "id": "q151",
+    "question": "What standard of backend stability does ILIZIEN promise commercial companies?",
+    "answer": "Absolute backend stability driven by robust query optimizations engineered inside ILIZIEN R&D Labs."
+  },
+  {
+    "id": "q152",
+    "question": "Can ILIZIEN engineer localized network nodes?",
+    "answer": "Yes, we construct localized database command nodes tailored to run securely in restricted physical zones."
+  },
+  {
+    "id": "q153",
+    "question": "What forms of testing are used to perfect user interfaces?",
+    "answer": "Multivariate interface testing and real-time conversion monitoring pipelines."
+  },
+  {
+    "id": "q154",
+    "question": "Is PHP web development still supported by ILIZIEN?",
+    "answer": "Yes, professional PHP web development is actively offered under our web development services menu."
+  },
+  {
+    "id": "q155",
+    "question": "Does the firm design print-ready marketing brochures?",
+    "answer": "Yes, high-resolution PDF and brochure designing is a staple of our Multimedia Graphic Design division."
+  },
+  {
+    "id": "q156",
+    "question": "What does the 'Absolute Cryptography' pillar block?",
+    "answer": "It blocks data exposure vectors, credential compromises, and lateral injection threats at system intersections."
+  },
+  {
+    "id": "q157",
+    "question": "Can I consult with an ILIZIEN architect over a video link?",
+    "answer": "Yes, booking a session via 'Consult an Architect' launches a secure technical consultation pipeline with leading engineering partners."
+  },
+  {
+    "id": "q158",
+    "question": "What framework backs up your cloud systems?",
+    "answer": "High-performance architectures leveraging expert-level AWS, Docker, and Kubernetes deployment engines."
+  },
+  {
+    "id": "q159",
+    "question": "Does ILIZIEN have a certified quality mark?",
+    "answer": "Yes, the official ISO 9001:2015 registration stamp confirms audited quality control across our software systems."
+  },
+  {
+    "id": "q160",
+    "question": "What is the relationship between speed and security at ILIZIEN?",
+    "answer": "Our mission is to achieve both simultaneously, completely eliminating the need to compromise speed to ensure high security."
+  },
+  {
+    "id": "q161",
+    "question": "Where are corporate offices and development pipelines mapped?",
+    "answer": "They are globally distributed, coordinated through our core engineering centers and ILIZIEN R&D Labs."
+  },
+  {
+    "id": "q162",
+    "question": "Can ILIZIEN manage custom web portal architectures?",
+    "answer": "Yes, high-capacity web portal engineering is a core competency within our development divisions."
+  },
+  {
+    "id": "q163",
+    "question": "Does the firm write code for data tracking on maritime vessels?",
+    "answer": "Yes, specialized fleet management systems like SAMUHA coordinate message logs across vessels."
+  },
+  {
+    "id": "q164",
+    "question": "What parameters define your secure corporate web hosting?",
+    "answer": "Automated daily backups, native hardware encryption, and edge caches optimized for sub-second delivery speeds."
+  },
+  {
+    "id": "q165",
+    "question": "Are your software systems built to match international standards?",
+    "answer": "Yes, they match rigorous international defense metrics and international quality guidelines like ISO 9001:2015."
+  },
+  {
+    "id": "q166",
+    "question": "Can ILIZIEN execute clean PSD to HTML conversions?",
+    "answer": "Yes, pixel-perfect PSD to HTML conversion services are fully managed under our web design branch."
+  },
+  {
+    "id": "q167",
+    "question": "What database engines does ILIZIEN support at an expert tier?",
+    "answer": "PostgreSQL and MySQL database engines are managed at an 'Expert' competency status."
+  },
+  {
+    "id": "q168",
+    "question": "What does affiliate marketing cover inside your growth suite?",
+    "answer": "Performance-based marketing setup, secure click tracking, and affiliate architecture alignment under Digital Marketing."
+  },
+  {
+    "id": "q169",
+    "question": "What is the main benefit of real-time diagnostic checks in defense software?",
+    "answer": "They allow commander networks to execute secure tactical choices based on completely verified sensor readings."
+  },
+  {
+    "id": "q170",
+    "question": "Does ILIZIEN build e-commerce tools for mobile platforms?",
+    "answer": "Yes, our mobile development division builds highly secure native and hybrid apps equipped with offline database sync loops."
+  },
+  {
+    "id": "q171",
+    "question": "What happens to system errors during an execution test?",
+    "answer": "They are captured by custom validation routines, logged via diagnostic blocks, and eliminated by our engineering core."
+  },
+  {
+    "id": "q172",
+    "answer": "Yes, we design completely tailored, modern, and high-conversion e-commerce web storefront architectures.",
+    "question": "Can ILIZIEN build an online storefront for a commercial brand?"
+  },
+  {
+    "id": "q173",
+    "question": "What does a collaborative culture provide to ILIZIEN teams?",
+    "answer": "It allows local architects to sync flawlessly with global innovators to resolve intricate technical software equations."
+  },
+  {
+    "id": "q174",
+    "question": "How does the Flipkart hub confirm student IDs safely?",
+    "answer": "Through a specialized validation logic layer built explicitly to interface with verification databases without compromising privacy."
+  },
+  {
+    "id": "q175",
+    "question": "What level of competency does your crew hold in HTML and CSS?",
+    "answer": "The engineering core carries a certified 'Expert' rank for both HTML and CSS frontend layers."
+  },
+  {
+    "id": "q176",
+    "question": "Does ILIZIEN engineer software for tracking spare parts audits?",
+    "answer": "Yes, our CMMS tracking matrix unifies tool audits, preventative tracking, and inventory levels into one hub."
+  },
+  {
+    "id": "q177",
+    "question": "What security protects automated token generations?",
+    "answer": "Absolute cryptography measures protect all token strings from generation through system intersection transitions."
+  },
+  {
+    "id": "q178",
+    "question": "Can ILIZIEN deploy local hardware configurations?",
+    "answer": "Yes, we maintain, build, and deploy specialized high-availability hardware server clusters for local operations."
+  },
+  {
+    "id": "q179",
+    "question": "What does the 'Contact' portal link provide?",
+    "answer": "It opens a direct pipeline to reach out to our corporate communications office for general or operational queries."
+  },
+  {
+    "id": "q180",
+    "question": "What makes ILIZIEN a trusted partner for defense labs?",
+    "answer": "Our strict adherence to air-gapped deployment capability, complete encryption paths, and sub-millisecond data execution."
+  },
+  {
+    "id": "q181",
+    "question": "Does ILIZIEN manage email marketing systems?",
+    "answer": "Yes, target group segmentations, campaign writing, and transmission tracking are handled within our marketing branch."
+  },
+  {
+    "id": "q182",
+    "question": "Are your user interfaces mobile-friendly by default?",
+    "answer": "Yes, our responsive web design service models guarantee perfect execution across mobile screen frameworks."
+  },
+  {
+    "id": "q183",
+    "question": "What does a 'compromise-free architecture' prevent?",
+    "answer": "It completely prevents systems from suffering from slow lookup speeds when security layers are active."
+  },
+  {
+    "id": "q184",
+    "question": "Can you integrate real-time exchange rates into an application?",
+    "answer": "Yes, as executed on the high-performance Tripathi Forex platform using dynamic live tracking tickers."
+  },
+  {
+    "id": "q185",
+    "question": "What is an enterprise SaaS tracker?",
+    "answer": "A cloud-hosted application engineered to organize large-scale corporate data, exemplified by our PMS Kanban tool."
+  },
+  {
+    "id": "q186",
+    "question": "Who validates the security frameworks inside ILIZIEN Labs?",
+    "answer": "Our senior systems architects and elite security engineers validate all code layers before deployment syncs occur."
+  },
+  {
+    "id": "q187",
+    "question": "Can I find details about your current infrastructure size online?",
+    "answer": "Yes, our core stats outline over 500 developers and 15,000 production sync milestones on our dashboard."
+  },
+  {
+    "id": "q188",
+    "question": "Does ILIZIEN design interactive digital books?",
+    "answer": "Yes, custom Flipbook Designing is an active service component inside our graphic design vertical."
+  },
+  {
+    "id": "q189",
+    "question": "How does ILIZIEN approach temporary code hotfixes?",
+    "answer": "We reject temporary patches entirely, choosing comprehensive architectural modeling and permanent structural integrity instead."
+  },
+  {
+    "id": "q190",
+    "question": "What is the primary URL to access the ILIZIEN portal?",
+    "answer": "The primary web link is ILIZIEN.COM."
+  },
+  {
+    "id": "q191",
+    "question": "What does the tag #IND-901 represent in your historical portfolio?",
+    "answer": "It is the archival system identifier tracking the INDRA database command platform developed for the navy."
+  },
+  {
+    "id": "q192",
+    "question": "Can your project management platform support resource allocation?",
+    "answer": "Yes, the PMS platform is engineered with dedicated Gantt chart views to handle complex resource allocations seamlessly."
+  },
+  {
+    "id": "q193",
+    "question": "Does ILIZIEN provide Linux-based web hosting packages?",
+    "answer": "Yes, managed Linux hosting is a foundational service offering within our corporate hosting frameworks."
+  },
+  {
+    "id": "q194",
+    "question": "What level of capability does the team have with JavaScript?",
+    "answer": "The engineering core is fully certified at an 'Expert' level across all JavaScript development paradigms."
+  },
+  {
+    "id": "q195",
+    "question": "Are your web systems optimized for edge cache deliveries?",
+    "answer": "Yes, our hosting architectures integrate optimized edge caching to guarantee sub-second page rendering and data load speeds."
+  },
+  {
+    "id": "q196",
+    "question": "What is the specific focus of the WESEE tasking system?",
+    "answer": "It serves as a secure internal engine built to distribute and manage system engineering tasks for defense teams safely."
+  },
+  {
+    "id": "q197",
+    "question": "Can ILIZIEN generate custom logos for corporate rebrandings?",
+    "answer": "Yes, logo design services are actively managed under our multimedia graphic design suite."
+  },
+  {
+    "id": "q198",
+    "question": "What does the 'Absolute Cryptography' pillar say about authentication tokens?",
+    "answer": "It dictates that every single token must be fully encrypted and audited at every network junction to block hijacking threats."
+  },
+  {
+    "id": "q199",
+    "question": "Does ILIZIEN handle multi-level access control frameworks?",
+    "answer": "Yes, engineering deep access controls for complex, multi-tiered architectures is a signature capability highlighted by our corporate clients."
+  },
+  {
+    "id": "q200",
+    "question": "How do I take the first step to engineer a software platform with ILIZIEN?",
+    "answer": "Navigate to the main interactive CTA block, click 'Consult an Architect', and schedule a scoping session with our engineering partners."
+  }
+]
